@@ -1,5 +1,7 @@
 ### 👋 Hello and welcome 👋
 
+Back at it after a couple of weeks of travel and skiing. It has been a very dry 2026 so far, with record heat in March that zpped an already thin snowpack.
+
 Here you will find a collection of repositories written mainly in Python and Ruby, with a fair amount of JavaScript mixed in. (If GitHub had been around when I developed flood-warning systems in Java and Visual Basic, there'd be some examples in those languages ;)   
 
 - 💬 Ask me about designing and building APIs and helping partners and developers use those APIs. Areas of focus: real-time data streaming, event-driven architectures, early-warning systems, and working with social and weather data.
