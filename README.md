@@ -25,8 +25,8 @@ For more than a decade before joining Gnip, I developed flood-warning software a
 📄 My CV, with experience, awards, and education: [jimmoffitt.github.io/cv.html](https://jimmoffitt.github.io/cv.html)
 
 📫 How to reach me: 
-* https://www.linkedin.com/in/jimmoffitt/
 * [@snowman.bsky.social](https://bsky.app/profile/snowman.bsky.social)
+* https://www.linkedin.com/in/jimmoffitt/
 
 <!--
 **jimmoffitt/jimmoffitt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
