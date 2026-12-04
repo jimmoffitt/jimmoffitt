@@ -22,6 +22,8 @@ For more than a decade before joining Gnip, I developed flood-warning software a
 
 🗺️ The full project history, with screenshots: [jimmoffitt.github.io](https://jimmoffitt.github.io)
 
+📄 My CV, with experience, awards, and education: [jimmoffitt.github.io/cv.html](https://jimmoffitt.github.io/cv.html)
+
 📫 How to reach me: 
 * https://www.linkedin.com/in/jimmoffitt/
 * [@snowman.bsky.social](https://bsky.app/profile/snowman.bsky.social)
